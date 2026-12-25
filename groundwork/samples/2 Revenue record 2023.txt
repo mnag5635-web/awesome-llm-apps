@@ -1,0 +1,11 @@
+REVENUE RECORD EXTRACT (fictional sample, not a real record)
+
+Village: Neelapalem
+Survey No: 112/3
+Pattadar name: Kavya Ramineni
+Extent: 2.15 acres
+Encumbrance: None
+
+Survey No: 112/4
+Pattadar name: Harish Gandikota
+Extent: 1 acre 25 cents

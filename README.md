@@ -1,4 +1,7 @@
 <a name="top"></a>
+
+> **This fork adds [Groundwork](groundwork/)**: three of these apps rebuilt into one local tool for finding stories, testing startup ideas and spotting contradictions in documents.
+
 <h1 align="center">
   <a href="docs/gallery/adaptive/awesome-llm-apps-150k.svg"><img src="docs/gallery/adaptive/awesome-llm-apps-150k.svg" width="100%" alt="Awesome LLM Apps. AI Agents, Skills &amp; RAG Apps. 150K GitHub Stars."></a>
 </h1>

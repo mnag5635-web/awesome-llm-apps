@@ -1,0 +1,42 @@
+{
+  "startup_ideas": {
+    "name": "Startup openings", "about": "Funding, regulation and pain points in the US and India", "hours": 72,
+    "keywords": ["raises", "funding", "seed", "series a", "startup", "launch", "regulation", "property", "land", "title", "compliance"],
+    "jobs": [
+      {"kind": "news", "query": "AI startup raises seed OR \"series A\"", "region": "US"},
+      {"kind": "news", "query": "proptech OR \"land records\" startup", "region": "IN"},
+      {"kind": "news", "query": "real estate title fraud OR automation", "region": "US"},
+      {"kind": "hn", "query": "Launch HN"}
+    ]
+  },
+  "video_topics": {
+    "name": "Daily video topics", "about": "Science, space and technology stories that animate well", "hours": 48,
+    "keywords": ["first", "discovered", "mystery", "record", "scientists", "robot", "space", "ancient", "hidden", "never"],
+    "jobs": [
+      {"kind": "news", "query": "scientists discover", "region": "US"},
+      {"kind": "news", "query": "space mission OR NASA OR ISRO", "region": "US"},
+      {"kind": "news", "query": "humanoid robot OR AI breakthrough", "region": "US"},
+      {"kind": "hn", "query": "science"}
+    ]
+  },
+  "indian_community": {
+    "name": "Indian community in the US", "about": "News, travel, festivals and store offers", "hours": 48,
+    "keywords": ["indian", "india", "telugu", "visa", "flight", "festival", "diwali", "sankranti", "temple", "free", "deal", "offer"],
+    "jobs": [
+      {"kind": "news", "query": "Indian American community", "region": "US"},
+      {"kind": "news", "query": "H-1B OR \"US visa\" Indians", "region": "US"},
+      {"kind": "news", "query": "Telugu NRI", "region": "IN"},
+      {"kind": "news", "query": "free giveaway OR freebies stores this week", "region": "US"}
+    ]
+  },
+  "ai_builders": {
+    "name": "AI builders", "about": "Agents, retrieval, evaluation and infrastructure", "hours": 72,
+    "keywords": ["agent", "agents", "mcp", "rag", "llm", "eval", "inference", "open source", "kubernetes", "benchmark"],
+    "jobs": [
+      {"kind": "hn", "query": "AI agent"},
+      {"kind": "hn", "query": "LLM"},
+      {"kind": "github", "query": "topic:ai-agents"},
+      {"kind": "arxiv", "query": "abs:\"LLM agents\""}
+    ]
+  }
+}

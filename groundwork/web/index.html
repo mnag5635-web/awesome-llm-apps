@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Groundwork</title>
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Groundwork</h1>
+  <nav aria-label="Tools">
+    <a href="#radar">Signal Radar</a><a href="#venture">Venture Scout</a><a href="#evidence">Evidence Graph</a>
+  </nav>
+  <div class="model">
+    <label>AI provider <select id="provider"></select></label>
+    <label>Model <select id="model"></select></label>
+    <span id="modelnote" role="status"></span>
+  </div>
+</header>
+<main>
+  <section id="radar" class="tool two">
+    <div>
+      <form id="scan">
+        <h2>What's worth your time today</h2>
+        <div id="lenses" class="choices" role="radiogroup" aria-label="Topic"></div>
+        <div class="row"><label class="grow">Also search for <input id="extra" maxlength="120" placeholder="Optional, for example: Dallas metro"></label>
+        <button>Find stories</button></div>
+      </form>
+      <div id="scanstatus" role="status"></div>
+      <ol id="stories"></ol>
+    </div>
+    <aside id="brief" aria-live="polite"><p class="empty">Pick a story to see why it ranked and turn it into a video plan.</p></aside>
+  </section>
+
+  <section id="venture" class="tool two" hidden>
+    <form id="scout">
+      <h2>Find the fatal flaw first</h2>
+      <label>Your idea <textarea id="idea" rows="5" required minlength="10" maxlength="2000"></textarea></label>
+      <div class="starters" id="starters"></div>
+      <div class="row"><label>Market <select id="market"><option>US</option><option>India</option><option>US and India</option></select></label>
+      <label class="grow">Who pays <input id="customer" maxlength="300"></label></div>
+      <fieldset><legend>Your assumptions</legend><div id="assume"></div></fieldset>
+      <button>Test this idea</button>
+    </form>
+    <div id="report">
+      <div id="progress" role="status"></div>
+      <div id="verdict"></div>
+      <figure id="finance"><figcaption></figcaption><canvas id="chart" height="260" role="img"></canvas><div id="figures"></div></figure>
+      <div id="memo"></div>
+      <div id="sources"></div>
+      <button id="save" type="button" class="quiet" hidden>Download report</button>
+    </div>
+  </section>
+
+  <section id="evidence" class="tool" hidden>
+    <div class="bar">
+      <h2>Where the paperwork disagrees</h2>
+      <label class="button" tabindex="0" id="uploadlabel">Add documents<input type="file" id="files" multiple accept=".pdf,.txt,.md"></label>
+      <button type="button" id="samples" class="quiet">Load land record samples</button>
+      <button type="button" id="deepen" class="quiet">Find more facts with AI</button>
+      <button type="button" id="clear" class="quiet">Remove all documents</button>
+      <span id="docstatus" role="status"></span>
+    </div>
+    <div class="sheet">
+      <div id="conflicts"></div>
+      <div id="map"><canvas id="graph" tabindex="0" aria-label="Map of facts and the documents they come from. The same facts are listed beside it."></canvas>
+        <ul class="key"><li class="k-subject">Subject</li><li class="k-value">Value</li><li class="k-document">Document</li><li class="k-conflict">Disagrees</li></ul></div>
+      <div id="detail"></div>
+    </div>
+    <form id="ask" class="row"><label class="grow">Ask your documents <input id="question" minlength="3" maxlength="500" required placeholder="What is the extent of survey 112/3?"></label><button>Ask</button></form>
+    <div id="answer" aria-live="polite"></div>
+  </section>
+</main>
+<script src="app.js" type="module"></script>
+</body>
+</html>

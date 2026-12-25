@@ -1,0 +1,16 @@
+FIELD SURVEY REPORT (fictional sample, not a real record)
+
+Village: Neelapalem
+Survey No: 112/3
+Owner: Kavya Ramineni
+Measured extent: 10,406 sq yards
+
+North: Land in Survey No 112/2
+South: Irrigation canal
+East: Village road
+West: Bund shared with Survey No 112/4
+
+Survey No: 112/4
+Owner: Harish Gandikota
+Measured extent: 1.50 acres
+Encumbrance: Mortgage to cooperative bank
